@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Signika+Negative:wght@300..700&display=swap');
+
+body{
+    font-family: "Inter";
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+}
+.container{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px 0px #dfdfe3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:flex-start;
+    flex: 1;
+    padding: 20px;
+    max-width: 500px;
+}
+
+#add-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+#title{
+    font-size: 28px;
+}
+
+#task-input{
+    font-size: 15px;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+#task-input::placeholder{
+    font-weight: 500;
+    color: rgb(62, 62, 62);
+}
+
+#add-btn{
+    font-size: 15px;
+    width: 100%;
+    max-width: 100px;
+    padding: 12px;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+#add-btn:hover{
+    cursor: pointer;
+}
+
+ul{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: left;
+    width: 100%;
+    list-style: none;
+    padding: 0;
+}
+
+li { 
+    font-size: 15px;
+    display: flex; 
+    justify-content: space-between;
+    border-bottom: 1px solid #dfdfe3;
+    margin: 5px 0; 
+    padding: 8px;
+    font-weight: 500;
+}
+
+li:hover{
+    cursor: pointer;
+}
+
+.delete-btn { 
+    background-color: #dc3545; 
+    border-radius: 5px;
+    color: white;
+    padding: 7.5px;
+    border: none; 
+    cursor: pointer; 
+}
+
+.done{
+    text-decoration: line-through; 
+    color: gray;
+}
+
+#counter{
+    width: 100%;
+    text-align: center;
+    color: #d5d5da;
+}
